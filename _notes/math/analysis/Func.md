@@ -12,3 +12,5 @@ permalink: /Mathematics/analysis/func
 [线性算子与线性泛函](https://CirnoPhysics.github.io/files/notes/FunAnalysis/operator.pdf)
 
 [凸性与对偶](https://CirnoPhysics.github.io/files/notes/FunAnalysis/HBT.pdf)
+
+[算子的谱](https://CirnoPhysics.github.io/files/notes/FunAnalysis/spectra.pdf)
