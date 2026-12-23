@@ -12,7 +12,7 @@ redirect_from:
 教育经历
 ======
 
-<img src="/images/myimages/img.png" alt="照片" style="float: right; width: 130px; margin: 0 0 15px 20px; border-radius: 6px;">
+<img src="/images/myimages/img.png" alt="照片" style="float: right; width: 450px; margin: 0 0 15px 20px; border-radius: 6px;">
 
 **华中科技大学**，本科，2023年9月--2027年6月
 -   物理学院，物理学
