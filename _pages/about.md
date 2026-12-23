@@ -36,5 +36,4 @@ redirect_from:
 - 华中科技大学物理学院 “星系与宇宙学” 本科创新基地负责人
 - 23至26级学数华科志愿辅导群管理员
 
-# 政治立场
-我的政治立场总体为左翼，具体可见[链接](https://cirnophysics.github.io/politics)
+
